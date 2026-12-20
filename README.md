@@ -24,25 +24,33 @@
 
 ---
 
-<!-- 3. ANALYST HIGHLIGHTS (3-Column Bento) -->
+<!-- 3. ANALYST HIGHLIGHTS (Separate Bento Cards) -->
 ## 🎧 Analyst Highlights
 
 <table width="100%">
   <tr>
-    <td width="33.33%" valign="top">
-      <p><code>TRACK #01 • CORE IDENTITY</code></p>
-      <h3>🧭 Dafa</h3>
-      <p><b>Computer Science</b> grad who loves automating reports, building dashboards, and turning raw data into decisions.</p>
+    <td width="32%" valign="top" bgcolor="#121212">
+      <br />
+      &nbsp;&nbsp;<code>TRACK #01 • CORE IDENTITY</code>
+      <h3>&nbsp;&nbsp;🧭 Dafa</h3>
+      <p>&nbsp;&nbsp;<b>Computer Science</b> grad who loves automating reports,<br />&nbsp;&nbsp;building dashboards, and turning raw data into decisions.</p>
+      <br />
     </td>
-    <td width="33.33%" valign="top">
-      <p><code>GENRE ON REPEAT</code></p>
-      <h3>📊 BI &amp; Stories</h3>
-      <p>Business Intelligence, Data Visualization, and Predictive Analytics crafted for clear stakeholder storytelling.</p>
+    <td width="2%"></td>
+    <td width="32%" valign="top" bgcolor="#191414">
+      <br />
+      &nbsp;&nbsp;<code>GENRE ON REPEAT</code>
+      <h3>&nbsp;&nbsp;📊 BI &amp; Stories</h3>
+      <p>&nbsp;&nbsp;Business Intelligence, Data Visualization, and<br />&nbsp;&nbsp;Predictive Analytics crafted for clear stakeholder storytelling.</p>
+      <br />
     </td>
-    <td width="33.33%" valign="top">
-      <p><code>NEXT QUEUE</code></p>
-      <h3>🌱 Leveling Up</h3>
-      <p>Advanced SQL, Data Engineering Basics, and modern Analytics workflows.</p>
+    <td width="2%"></td>
+    <td width="32%" valign="top" bgcolor="#121212">
+      <br />
+      &nbsp;&nbsp;<code>NEXT QUEUE</code>
+      <h3>&nbsp;&nbsp;🌱 Leveling Up</h3>
+      <p>&nbsp;&nbsp;Advanced SQL, Data Engineering Basics, and<br />&nbsp;&nbsp;modern Analytics workflows.</p>
+      <br />
     </td>
   </tr>
 </table>
@@ -51,59 +59,58 @@
 
 ---
 
-<!-- 4. TOP ROTATION (Tools & Stack Table) -->
+<!-- 4. TOP ROTATION (Card Grid Layout) -->
 ## 🛠️ Top Rotation (Tools &amp; Stack)
 
 <table width="100%">
-  <thead>
-    <tr>
-      <th align="center" width="10%">SLOT</th>
-      <th align="left" width="22%">TOOL</th>
-      <th align="left" width="46%">ROLE IN PIPELINE</th>
-      <th align="left" width="22%">VIBE</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><b>#1</b></td>
-      <td><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /></td>
-      <td>Joins, CTEs, window functions &amp; data prep</td>
-      <td><i>Heavy rotation</i></td>
-    </tr>
-    <tr>
-      <td align="center"><b>#2</b></td>
-      <td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /></td>
-      <td>Cleaning, EDA &amp; automation</td>
-      <td><i>Daily driver</i></td>
-    </tr>
-    <tr>
-      <td align="center"><b>#3</b></td>
-      <td><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" /></td>
-      <td>Interactive executive dashboards</td>
-      <td><i>Main stage</i></td>
-    </tr>
-    <tr>
-      <td align="center"><b>#4</b></td>
-      <td><img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" /></td>
-      <td>Fast audits, pivots &amp; ad-hoc checks</td>
-      <td><i>Classic</i></td>
-    </tr>
-    <tr>
-      <td align="center"><b>#5</b></td>
-      <td><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></td>
-      <td>Notebooks &amp; visual experiments</td>
-      <td><i>Lab</i></td>
-    </tr>
-    <tr>
-      <td align="center"><b>#6</b></td>
-      <td><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /></td>
-      <td>Version control &amp; collaboration</td>
-      <td><i>Backstage</i></td>
-    </tr>
-  </tbody>
+  <tr>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#1</b> &nbsp;
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+      &nbsp; <sub><i>Heavy rotation</i></sub><br />
+      <sub>Joins, CTEs, window functions &amp; data prep</sub>
+    </td>
+    <td width="2%"></td>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#2</b> &nbsp;
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      &nbsp; <sub><i>Daily driver</i></sub><br />
+      <sub>Cleaning, EDA &amp; automation</sub>
+    </td>
+  </tr>
+  <tr><td colspan="3" height="8"></td></tr>
+  <tr>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#3</b> &nbsp;
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+      &nbsp; <sub><i>Main stage</i></sub><br />
+      <sub>Interactive executive dashboards</sub>
+    </td>
+    <td width="2%"></td>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#4</b> &nbsp;
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
+      &nbsp; <sub><i>Classic</i></sub><br />
+      <sub>Fast audits, pivots &amp; ad-hoc checks</sub>
+    </td>
+  </tr>
+  <tr><td colspan="3" height="8"></td></tr>
+  <tr>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#5</b> &nbsp;
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+      &nbsp; <sub><i>Lab</i></sub><br />
+      <sub>Notebooks &amp; visual experiments</sub>
+    </td>
+    <td width="2%"></td>
+    <td width="49%" valign="top" bgcolor="#121212">
+      <b>#6</b> &nbsp;
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      &nbsp; <sub><i>Backstage</i></sub><br />
+      <sub>Version control &amp; collaboration</sub>
+    </td>
+  </tr>
 </table>
-
-<br />
 
 ---
 
